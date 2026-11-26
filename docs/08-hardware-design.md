@@ -109,7 +109,7 @@ The charger has no power path (HW-OI-1): charge with MAIN off until it is replac
 
 ## Printing
 
-PETG, 0.4 mm nozzle, 6 perimeters, 25 % gyroid infill. STLs in `cad/out/stl/` are already in print orientation; no supports needed.
+PETG, 0.4 mm nozzle, 6 perimeters, 25 % gyroid infill. STLs in `cad/print/` are already in print orientation; no supports needed.
 
 | Part | Orientation | Notes |
 | --- | --- | --- |

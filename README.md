@@ -40,10 +40,10 @@ python3 tools/powercut_harness.py --cycles 10000   # long kill-9 durability run
 ```sh
 pip install cadquery trimesh rtree   # laptop only
 python3 cad/check.py                 # design-rule checks -> docs/09-hardware-checks.md
-python3 cad/build.py                 # STEP assembly, print-ready STLs, 3D viewer -> cad/out/
+python3 cad/build.py                 # cad/tablet.step, cad/print/*.stl, cad/out/viewer.html
 ```
 
-Open `cad/out/tablet.step` in Fusion, Onshape or FreeCAD, or `cad/out/viewer.html` in a browser. CI also builds these on every push; download them from the run's artifacts.
+**Just want to print or edit in Fusion?** You don't need Python: the STLs are in [`cad/print/`](cad/print/) and the full assembly is [`cad/tablet.step`](cad/tablet.step). See [cad/README.md](cad/README.md).
 
 ## Repository map
 

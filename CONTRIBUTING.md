@@ -36,7 +36,7 @@ CI runs the same commands on every pull request.
 - **Every change serves a requirement.** Find its ID in [02-requirements.md](docs/02-requirements.md). If none fits, add a requirement in the same pull request (ID, text, source, verification method, rationale).
 - **Test names start with the requirement ID.** JavaScript: `test('REQ-PLN-003 never schedules sleep inside a critical block', ...)`. Python: `def test_REQ_HW_011_each_key_press_is_counted_once(self)`. That's how `tools/trace.py` links tests to requirements.
 - **An open item is a TODO test, not a missing test.** Use `{ todo: 'OI-1: ...' }` in JS or `self.skipTest('REVIEW: ...')` in Python, so the report shows it as open.
-- **Don't edit generated files by hand:** `docs/traceability.md`, `docs/09-hardware-checks.md`, `cad/out/*`, `web/dist/*`. Rerun the tool instead, and commit `cad/out/check-report.json` with any CAD change.
+- **Don't edit generated files by hand:** `docs/traceability.md`, `docs/09-hardware-checks.md`, `cad/out/*`, `cad/print/*`, `cad/tablet.step`, `web/dist/*`. Rerun the tool instead, and commit `cad/out/check-report.json`, `cad/print/` and `cad/tablet.step` with any CAD change (`python3 cad/check.py && python3 cad/build.py`).
 - **The engine stays deterministic.** No `Math.random()`, `Date.now()` or anything time-dependent inside `engine/engine.js`. Pass time in.
 - **No network calls.** The service binds to 127.0.0.1 and nothing calls out (REQ-OPS-001/002). A test checks this.
 - **Records are append-only.** Never change the meaning of an existing record type; add a new one.
