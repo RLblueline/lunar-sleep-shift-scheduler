@@ -72,7 +72,7 @@ The charger has no power path (HW-OI-1): charge with MAIN off until it is replac
 | MODE toggle | 6 | Down (CTRL) throw to GND | Open wire reads CREW: crew screen (safe) |
 | TEST toggle | 22 | Up (on) throw to GND | Open wire reads off; fault tools also need the build flag |
 | Charger present | 24 | Collector of an NPN whose base sees the charger's 5 V through 10 kΩ (4.7 kΩ to GND) | Active low: charger present pulls GPIO 24 to GND |
-| PWR key | — | Pi 5 J2 power-button header (no GPIO) | Press to boot after a shutdown; hold 5 s to force off |
+| PWR key | None | Pi 5 J2 power-button header (no GPIO) | Press to boot after a shutdown; hold 5 s to force off |
 | ACK backlight | 23 | Red 3 mm LED + 1 kΩ | PWM, capped at 30 % duty |
 | Cool white PWM | 12 | LIGHT OUT pin 1 via MOSFET | 6500 K channel |
 | Warm white PWM | 13 | LIGHT OUT pin 2 via MOSFET | 2700 K channel |
@@ -105,7 +105,7 @@ The charger has no power path (HW-OI-1): charge with MAIN off until it is replac
 | 1 | 12 V LED panel: cool white, warm white and red strips, plus its own 12 V supply | Habitat light stand-in for the demo |
 | 1 | NPN transistor (2N3904) + 10 kΩ and 4.7 kΩ resistors | Charger-present sense |
 | 1 | 0.5 mm foam gasket tape, VHB tape, 12 mm webbing | Display seal, overlay, tether |
-| — | 22 AWG silicone wire (power), 28 AWG ribbon (signals), JST-XH connectors | Wiring |
+| As needed | 22 AWG silicone wire (power), 28 AWG ribbon (signals), JST-XH connectors | Wiring |
 
 ## Printing
 

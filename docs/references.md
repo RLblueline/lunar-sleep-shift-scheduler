@@ -2,7 +2,7 @@
 
 Confirmed sources (checked October 2026):
 
-- NASA-STD-3001, NASA Space Flight Human-System Standard, Vol. 2 — requirements V2 8055 (Physiological Effects of Light, Circadian Entrainment) and V2 8057 (Lighting Adjustability).
+- NASA-STD-3001, NASA Space Flight Human-System Standard, Vol. 2: requirements V2 8055 (Physiological Effects of Light, Circadian Entrainment) and V2 8057 (Lighting Adjustability).
 - NASA OCHMO Technical Brief OCHMO-TB-026, Lighting Design. https://www.nasa.gov/sites/default/files/atoms/files/lighting_design_technical_brief_ochmo.pdf
 - Maida, J. C. (2014). Solid State Lighting Assembly for the ISS (general 4500 K, pre-sleep 2700 K, phase-shift 6500 K). NTRS 20160005080. https://ntrs.nasa.gov/citations/20160005080
 - NASA-STD-7009B, Standard for Models and Simulations (2024). https://standards.nasa.gov/sites/default/files/standards/NASA/B/1/NASA-STD-7009B-Final-3-5-2024.pdf

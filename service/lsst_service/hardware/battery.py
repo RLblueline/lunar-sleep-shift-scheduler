@@ -52,7 +52,7 @@ class Ina260Battery:
     kind = "ina260"
 
     def __init__(self, bus: int = 1, addr: int = 0x40):
-        from smbus2 import SMBus
+        from smbus2 import SMBus  # imported only on the Pi
         self._bus, self._addr = SMBus(bus), addr
 
     def _reg(self, reg: int) -> int:

@@ -353,7 +353,8 @@ def key_cap(name, p=P):
     c = rbox(p.key_w, p.key_w, top - (under - 0.3), 3.0, x - p.key_w / 2, y - p.key_w / 2, under - 0.3)
     c = c.union(rbox(p.key_flange, p.key_flange, 1.5, 3.0, x - p.key_flange / 2, y - p.key_flange / 2, under - 1.8))
     if name == "ACK":
-        c = c.cut(cyl_z(3.2, 3.0, LED[0], LED[1], under - 1.8 - 0.01))   # pocket for the red LED   # raised ring: ACK can be found by touch (V2 10068)
+        c = c.cut(cyl_z(3.2, 3.0, LED[0], LED[1], under - 1.8 - 0.01))   # pocket for the red LED
+        # raised ring so ACK can be found by touch (V2 10068)
         ring = rbox(p.key_w - 5, p.key_w - 5, 0.6, 2.0, x - (p.key_w - 5) / 2, y - (p.key_w - 5) / 2, top)
         ring = ring.cut(rbox(p.key_w - 7, p.key_w - 7, 0.6, 1.0, x - (p.key_w - 7) / 2, y - (p.key_w - 7) / 2, top))
         c = c.union(ring)

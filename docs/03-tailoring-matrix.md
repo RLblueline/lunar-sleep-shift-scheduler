@@ -4,7 +4,7 @@ This prototype is designed to NASA standards with documented tailoring. It is **
 
 Status key: **C** complies · **P** partially complies · **T** tailored (met a different way, with rationale) · **N/A** not applicable to a ground prototype.
 
-## NPR 7150.2D — NASA Software Engineering Requirements (Class C, proposed)
+## NPR 7150.2D: NASA Software Engineering Requirements (Class C, proposed)
 
 | Area | Status | How it is met | Evidence |
 | --- | --- | --- | --- |
@@ -17,10 +17,10 @@ Status key: **C** complies · **P** partially complies · **T** tailored (met a 
 | Peer review / inspections | T | Teammate reviews each change; no formal inspection records yet | Team process |
 | Software assurance | T | Assurance tasks to be done by a team member who did not write the code under review | 07-verification-plan.md |
 | Cybersecurity | P | Local-only service, no outbound calls, input size limits | REQ-OPS-001, REQ-OPS-002 |
-| Independent V&V | N/A | Not required for Class C | — |
+| Independent V&V | N/A | Not required for Class C | None |
 | Software release and maintenance plans | P | Build script and versioned releases; no maintenance plan yet | web/build.py |
 
-## NASA-STD-8739.8 — Software Assurance and Software Safety
+## NASA-STD-8739.8: Software Assurance and Software Safety
 
 | Area | Status | How it is met | Evidence |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ Status key: **C** complies · **P** partially complies · **T** tailored (met a 
 | Hazard controls verified | P | Controls tested where automatable (REQ-SAF-001, -003); others demonstrated | traceability.md |
 | Test tools isolated from operations | C | Fault injection disabled by configuration | REQ-SAF-003 |
 
-## NASA-STD-7009 — Models and Simulations
+## NASA-STD-7009: Models and Simulations
 
 | Area | Status | How it is met | Evidence |
 | --- | --- | --- | --- |
@@ -38,10 +38,10 @@ Status key: **C** complies · **P** partially complies · **T** tailored (met a 
 | Validation against referent data | P | Model PRC compared in shape only; quantitative comparison with published human PRC pending | OI-1 |
 | Input pedigree | P | Constants from Forger et al. 1999; light inputs simulated until the sensor rig runs | 05 |
 | Uncertainty quantification | P | Monte Carlo over intrinsic period; readiness-weight uncertainty pending | OI-2 |
-| Results robustness and use history | N/A | New model use; no history yet | — |
+| Results robustness and use history | N/A | New model use; no history yet | None |
 | Credibility assessment | P | Self-assessed per factor | 05-model-credibility.md |
 
-## NASA-STD-3001 and OCHMO-TB-026 — Crew health and lighting
+## NASA-STD-3001 and OCHMO-TB-026: Crew health and lighting
 
 | Area | Status | How it is met | Evidence |
 | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ Status key: **C** complies · **P** partially complies · **T** tailored (met a 
 | Flight hardware qualification (vibration, thermal vacuum, outgassing) | N/A | Ground demonstration unit only. |
 | Electrical parts and wiring standards for flight | N/A | Bench wiring; follow good practice and fuse the battery. |
 
-## NASA-STD-3001 Vol. 2 — tablet hardware (design-rule audit, October 2026)
+## NASA-STD-3001 Vol. 2: tablet hardware (design-rule audit, October 2026)
 
 Requirement text checked on nasa.gov. The numeric tables (9.3-1, 9.3-2, 10.4-4, F.5-1) are images on nasa.gov and have not been read yet (HW-OI-2).
 

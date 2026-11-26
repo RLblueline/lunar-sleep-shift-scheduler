@@ -93,7 +93,7 @@ class GpioControls(SimulatedControls):
     kind = "gpio"
 
     def __init__(self, pins: dict | None = None):
-        from gpiozero import Button, PWMLED
+        from gpiozero import Button, PWMLED  # imported only on the Pi
         super().__init__()
         p = {**PINS, **(pins or {})}
         self._keys = {k: Button(p[k], pull_up=True, bounce_time=0.03) for k in KEYS}

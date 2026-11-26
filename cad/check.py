@@ -94,10 +94,7 @@ def bbox_gap(a, b):
 
 
 def overlap_volume(a, b):
-    try:
-        return a.intersect(b).val().Volume()
-    except Exception:
-        return 0.0
+    return a.intersect(b).val().Volume()
 
 
 def main():

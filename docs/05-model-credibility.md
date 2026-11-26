@@ -23,14 +23,14 @@ Integration: fixed-step RK4, 6 min step, deterministic (REQ-VER-001).
 
 | Factor | Current level | Evidence | Gap |
 | --- | --- | --- | --- |
-| Verification | Good | Entrainment test; determinism test; cross-language checks | — |
+| Verification | Good | Entrainment test; determinism test; cross-language checks | None |
 | Validation | Weak | PRC has correct shape (REQ-MDL-002) | Crossover misses ±1 h target (OI-1); no comparison with published PRC data points yet |
 | Input pedigree | Moderate | Published constants | Light inputs are assumed until the sensor rig runs |
 | Uncertainty | Weak | Monte Carlo over τ 23.7–24.7 h | Readiness weights unfitted (OI-2) |
 | Robustness | Moderate | Plans tested across slam sizes and timing | No sensitivity analysis of constants |
-| Use history | None | New | — |
+| Use history | None | New | None |
 | M&S management | Moderate | Version control; tests in repo | No formal review records |
-| People qualifications | Student team | — | Mentor review recommended |
+| People qualifications | Student team | None | Mentor review recommended |
 
 ## Open items
 

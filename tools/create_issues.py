@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import shutil
 import subprocess
 import sys
 
@@ -53,6 +54,9 @@ def body_for(issue, roles):
 
 
 def main():
+    if not shutil.which("gh"):
+        sys.exit("This script needs the GitHub CLI. Install it (macOS: brew install gh, or see cli.github.com), "
+                 "run gh auth login, then run this again.")
     ap = argparse.ArgumentParser()
     ap.add_argument("repo", help="OWNER/REPO")
     ap.add_argument("--dry-run", action="store_true")
