@@ -8,6 +8,10 @@ Designed to NASA standards with documented tailoring; not certified. See the [ta
 
 **New to the team? Start with [docs/00-start-here.md](docs/00-start-here.md)**, then the [team plan](docs/10-team-plan.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Run it on a Mac (no Terminal)
+
+Double-click **`mac/Start Demo.command`**. It builds the app, starts it and opens it in your browser; keep its window open while you use the app. Double-click **`mac/Reset Demo Data.command`** to go back to the fresh sample mission. The 3D model is `cad/out/viewer.html`. The first time, macOS may ask you to allow Terminal to run it. If it says the file can't be opened, right-click it, choose Open, then Open again.
+
 ## Run it on a laptop
 
 Needs Python 3.10+ and Node 18+. Nothing else for the software.
