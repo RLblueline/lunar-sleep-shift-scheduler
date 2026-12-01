@@ -127,6 +127,7 @@ table.mini { font-size: 13px; max-width: 420px; }
 [hidden] { display: none !important; }
 .status.batt { color: var(--ink); } .status.batt.low { color: var(--crit); }
 #shutdown { position: fixed; inset: 0; background: #000; color: #b8321c; display: grid; place-items: center; z-index: 20; text-align: center; padding: 24px; }
+#shutdown button { margin-top: 16px; background: #000; color: #b8321c; border: 1px solid #b8321c; border-radius: 6px; padding: 10px 18px; font: inherit; cursor: pointer; }
 #shutdown h2 { font: 600 28px var(--f-display); margin: 0 0 12px; }
 .faults[inert] { opacity: .45; }
 .btn-primary:disabled { opacity: .5; cursor: default; }
@@ -191,7 +192,7 @@ footer { max-width: 1180px; margin: 28px auto 0; font-size: 12px; color: var(--i
 <main id="main"></main>
 <footer>Sample mission data and fictional crew. Mission clock is simulated: drag it to see how the plan plays out. Advisory tool for a NASA HUNCH prototype; not for operational use.</footer>
 <div id="toast" role="status" hidden></div>
-<div id="shutdown" role="alertdialog" aria-label="Shutting down" hidden><div><h2>Battery empty</h2><p>Everything is saved. The tablet is shutting down safely.</p><p>Plug in the charger, then press PWR to restart.</p></div></div>
+<div id="shutdown" role="alertdialog" aria-label="Shutting down" hidden><div><h2>Battery empty</h2><p>Everything is saved. The tablet is shutting down safely.</p><p>Plug in the charger, then press PWR to restart.</p><button id="shutdown-sim" data-act="sim" data-k="ext_power" data-v="true" hidden>Plug in charger (simulated)</button></div></div>
 <script id="engine-src">
 /*ENGINE*/
 </script>

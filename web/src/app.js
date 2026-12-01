@@ -477,6 +477,7 @@ function pollHw() {
   if (App.lightsFollow !== c.lights_link) { App.lightsFollow = c.lights_link; App.lightMode = null; changed = true; }   // the switch always wins
   renderBattery();
   $('#shutdown').hidden = !c.shutting_down;
+  $('#shutdown-sim').hidden = c.driver !== 'simulated';   // on a laptop the real charger button is hidden behind this screen
   if (changed) render();
 }
 function renderBattery() {
